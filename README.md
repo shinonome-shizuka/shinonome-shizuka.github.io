@@ -42,7 +42,8 @@ Control is Power.
   - `id`：strava账号id，从小组件src里复制即可
   - `token`：授权token，从小组件src里复制即可
   - `type`：`activity-summary`或者`latest-rides`
-- [ ] Bilibili视频链接shortcodes
+- [x] Bilibili视频链接shortcodes
+  - [x] 已弃用，现有内容直接使用 `iframe` 或链接嵌入，无需单独 shortcode
 
 
 ## Articles To-do
@@ -55,8 +56,8 @@ Control is Power.
 - [ ] 准备VAM的折腾新文章
 - [ ] 准备一篇《蝇王》读后感
 - [ ] 准备一篇《骆驼祥子》读后感
-- [ ] 把炸了的图都换成七牛云图床
-  - [ ] 把所有的 `tva1.sinaimg.cn` 换成 `image.theworldr4.eu.org`
+- [x] 把炸了的图都换成七牛云图床
+  - [x] 把所有的 `tva1.sinaimg.cn` 换成 `image.theworldr4.eu.org`
 
 ## Time to Rewrite
 
